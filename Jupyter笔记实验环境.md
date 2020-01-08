@@ -7,7 +7,7 @@ Jupyter笔记实验环境是提交html和pdf格式如图6，里面包含了学�
 * 回答：可以把数据直接下载下来，然后保存成文件。然后创建一个新的jupyter笔记实验，可以上传自己的实验数据集，然后就可以让学生在实验时直接下载使用数据集了。
 
 ***
-jupyter实验环境如何使用？
+### jupyter实验环境如何使用？
 我们专门录制了视频，方便教师和学生使用Jupyter使用环境。
 Jupyter使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelp.html)
 JupyterLab使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelpeasy.html)
