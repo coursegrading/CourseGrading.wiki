@@ -9,5 +9,5 @@ Jupyter笔记实验环境是提交html和pdf格式如图6，里面包含了学�
 ***
 ### jupyter实验环境如何使用？
 我们专门录制了视频，方便教师和学生使用Jupyter使用环境。
-Jupyter使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelp.html)
-JupyterLab使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelpeasy.html)
+* Jupyter使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelp.html)
+* JupyterLab使用帮助：[Jupyter实验环境使用视频教程](http://educg.net.cn/helpvideo/jupyterlibhelpeasy.html)
