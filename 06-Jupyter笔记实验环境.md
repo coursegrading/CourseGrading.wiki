@@ -1,6 +1,6 @@
 ### Jupyter笔记实验环境支持的实验报告格式？
 Jupyter笔记实验环境是提交html和pdf格式如图6，里面包含了学生代码。不支持word格式，虚拟桌面实验环境可以提交word格式实验报告。
-
+![test](https://raw.githubusercontent.com/wiki/coursegrading/CourseGrading/images/jupyter/jupyter_report.png)
 ***
 ### 如何上传一些让学生用于实验的数据集？
 * 具体问题：有一些很好的数据集，想上传到系统上，让学生用来做实验，有这样的功能吗？比如上面的链接是国外的，想把这个链接变成系统平台内的一个链接？
